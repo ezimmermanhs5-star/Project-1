@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VotingWindow</class>
+ <widget class="QMainWindow" name="VotingWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>420</width>
+    <height>420</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Voting Application</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+
+    <!-- Voter ID -->
+    <item>
+     <widget class="QLabel" name="label_id">
+      <property name="text">
+       <string>Enter Voter ID:</string>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QLineEdit" name="id_input"/>
+    </item>
+
+    <!-- Party Selection -->
+    <item>
+     <widget class="QLabel" name="label_party">
+      <property name="text">
+       <string>Select Party:</string>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QRadioButton" name="dem_radio">
+      <property name="text">
+       <string>Democrat</string>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QRadioButton" name="rep_radio">
+      <property name="text">
+       <string>Republican</string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- Submit Button -->
+    <item>
+     <widget class="QPushButton" name="submit_button">
+      <property name="text">
+       <string>Submit Vote</string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- Message Label -->
+    <item>
+     <widget class="QLabel" name="message_label">
+      <property name="text">
+       <string></string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- Vote Tally -->
+    <item>
+     <widget class="QLabel" name="dem_count_label">
+      <property name="text">
+       <string>Democrat: 0</string>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QLabel" name="rep_count_label">
+      <property name="text">
+       <string>Republican: 0</string>
+      </property>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
